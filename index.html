@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/hero.css">  <!-- Nuevo: Enlace al CSS del Hero -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/animacion.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+    <title>INOX DEL LAGO</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <img src="imagenes/INOXIDABLES.png" alt="Logotipo" class="logo-img">
+        </div>
+        <nav class="nav">
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-list">
+                <li class="close-btn" onclick="toggleMenu()">✕</li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li class="has-submenu">
+                    <a href="servicios.html">Servicios <i class="fas fa-chevron-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="servicios.html#nivelacion">Nivelación y Corte</a></li>
+                        <li><a href="servicios.html#cinta">Corte en Cinta</a></li>
+                        <li><a href="servicios.html#rebobinados">Rebobinados</a></li>
+                        <li><a href="servicios.html#cizalla">Corte en Cizalla</a></li>
+                        <li><a href="servicios.html#pulido">Pulido P3 y P4</a></li>
+                        <li><a href="servicios.html#vinil">Colocación Vinil</a></li>
+                        <li><a href="servicios.html#soldadura">Corte y Soldadura</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Nuevo: Sección Hero después del Header -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="imagenes/INOXIDABLES.png" alt="Logo Maquila Industrial - En Construcción" class="hero-logo">  <!-- Logo centrado -->
+            <div id="countdown" class="countdown">  <!-- Contador dinámico -->
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">00</span>
+                    <span class="countdown-label">Días</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">00</span>
+                    <span class="countdown-label">Horas</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">00</span>
+                    <span class="countdown-label">Minutos</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Segundos</span>
+                </div>
+            </div>
+            <p class="hero-legend">EN CONSTRUCCIÓN PRÓXIMAMENTE</p>  <!-- Leyenda fija -->
+        </div>
+    </section>
+
+    <!-- Seccion parallax -->
+
+    <section class="sect1">
+        <h2 class="sect1h2">Nosotros</h2>
+    </section>
+
+    <section class="sect2" id="nosotros">
+    <div class="sect2-container">
+        <div class="sect2-content">
+            <h2 class="sect2h2">¿Quienes Somos?</h2>
+            <p class="texto2">Centro de servicio especializado en procesamiento y comercialización de Aluminio y Acero Inoxidable, con una importante participación en la industria manufacturera, en sectores como:</p>
+            
+            <div class="sectores-list">
+                <div class="sectores-column">
+                    <ul>
+                        <li>Electrónica</li>
+                        <li>Carrocera</li>
+                        <li>Refrigeración</li>
+                    </ul>
+            </div>
+                <div class="sectores-column">
+                    <ul>
+                        <li>Construcción</li>
+                        <li>Decoración</li>
+                        <li>Mobiliario</li>
+                    </ul>
+                </div>
+                <div class="sectores-column">
+                    <ul>
+                        <li>Petroquímica</li>
+                        <li>entre otras...</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sect2-image">
+            <img src="imagenes/aluminio-inoxidable.jpg" alt="Aluminio y Acero Inoxidable">
+        </div>
+        
+    </div>
+</section>
+
+    <section class="sect3">
+        <h2 class="sect2h2">Ventajas Competitivas</h2>
+    </section>
+
+    <section class="sect2 sect2-centered">
+        <h2 class="sect2h2">Somos Lideres</h2>
+        <p class="texto2">Calidad. Tiempo de entrega de 24, 48 y 72 hrs. Producto a la medida del cliente.</p>
+
+        <div class="circulos-container">
+        <div class="circulo-item">
+            <div class="circulo">
+                <img src="imagenes/calidad.jpg" alt="Calidad">
+            </div>
+            <p class="circulo-titulo">Calidad</p>
+        </div>
+        <div class="circulo-item">
+            <div class="circulo">
+                <img src="imagenes/tiempo.jpg" alt="Tiempo de Entrega">
+            </div>
+            <p class="circulo-titulo">Tiempo de Entrega</p>
+        </div>
+        <div class="circulo-item">
+            <div class="circulo">
+                <img src="imagenes/medida.jpg" alt="A la Medida">
+            </div>
+            <p class="circulo-titulo">A la Medida</p>
+        </div>
+    </div>
+
+    </section>
+
+    <section class="sect4">
+        <h2 class="sect3h2">Somos Lideres</h2>
+
+
+
+    </section>
+
+    <!-- Seccion animada -->
+
+    <section class="columns-section">
+            <div class="column steel-column"> <!-- Cambiar a Verde → Acero -->
+                <div class="column-content">
+                    <h2>Niveladora de Presición</h2>
+                    <img src="imagenes/presicion.png" alt="Precisión" class="column-icon">
+                    <p>Nivelación y corte a medida (transversal)</p>
+                </div>
+            </div>
+            <div class="column aluminum-column">  <!-- Cambiar Blanco → Aluminio -->
+                <div class="column-content">
+                    <h2>Cizalla Manual</h2>
+                    <img src="imagenes/cizalla.png" alt="Cizalla" class="column-icon">
+                    <p>Nivelación y corte a medida (transversal)</p>
+                </div>
+            </div>
+            <div class="column copper-column">    <!-- Cambiar a Rojo → Cobre -->
+                <div class="column-content">
+                    <h2>Pulidora</h2>
+                    <img src="imagenes/pulido.png" alt="Pulido" class="column-icon">
+                    <p>Pulido P3 y P4 en acero inoxidable</p>
+                </div>
+            </div>
+        </section>
+
+        <script src="js/animacion.js"></script>
+
+        <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-container">
+                    <!-- Sección de logotipo -->
+                    <div class="footer-logo">
+                        <img src="imagenes/INOXIDABLES.png" alt="Logotipo" class="footer-logo-img">
+
+                    </div>
+
+                    <!-- Separador -->
+                    <div class="separator"></div>
+
+                    <!-- Sección central: Menú y Dirección -->
+                    <div class="footer-center">
+                        <div class="footer-menu">
+                            <h3>Servicios</h3>
+                            <ul>
+                                <li><a href="servicios.html#nivelacion">Nivelación y Corte</a></li>
+                                <li><a href="servicios.html#cinta">Corte en Cinta</a></li>
+                                <li><a href="servicios.html#rebobinados">Rebobinados</a></li>
+                                <li><a href="servicios.html#cizalla">Corte en Cizalla</a></li>
+                                <li><a href="servicios.html#pulido">Pulido P3 y P4</a></li>
+                                <li><a href="servicios.html#vinil">Colocación Vinil</a></li>
+                                <li><a href="servicios.html#soldadura">Corte y Soldadura</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-address">
+                            <h3>Dirección</h3>
+                            <p><i class="fas fa-map-marker-alt"></i> Halcon Oriente #20 Col. Lago de Guadalupe Cuatitlan Izcalli Edo. Mex. 54760</p>
+                        </div>
+                    </div>
+
+                    <!-- Separador -->
+                    <div class="separator"></div>
+
+                    <!-- Sección de contacto -->
+                    <div class="footer-contact">
+                        <h3>Contacto</h3>
+                        <p><i class="fas fa-phone"></i> 01(55)6798 0568-69</p>
+                        <p><i class="fas fa-envelope"></i> ventas@inoxdelago.com</p>
+                    </div>
+                </div>
+
+                <!-- Redes sociales -->
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </footer>
+
+            <script src="js/hero.js" defer></script>
+
+            <script>
+                function toggleMenu() {
+                    const navList = document.querySelector('.nav-list');
+                    navList.classList.toggle('active');
+                }
+               // Toggle submenú en móvil
+                document.addEventListener('DOMContentLoaded', function() {
+                    const hasSubmenu = document.querySelector('.has-submenu > a');
+
+                    if (window.innerWidth <= 767) {
+                        hasSubmenu.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            this.parentElement.classList.toggle('active');
+                        });
+                    }
+                });
+            </script>
+</body>
+</html>

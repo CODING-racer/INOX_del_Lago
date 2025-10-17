@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/servicios.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+    <title>Servicios - Inoxidables del Lago</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="imagenes/INOXIDABLES.png" alt="Logotipo" class="logo-img">
+        </div>
+        <nav class="nav">
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-list">
+                <li class="close-btn" onclick="toggleMenu()">✕</li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#nosotros">Nosotros</a></li>
+                <li class="has-submenu">
+                    <a href="servicios.html">Servicios <i class="fas fa-chevron-down"></i></a>
+                    <ul class="submenu">
+                        <li><a href="servicios.html#nivelacion">Nivelación y Corte</a></li>
+                        <li><a href="servicios.html#cinta">Corte en Cinta</a></li>
+                        <li><a href="servicios.html#rebobinados">Rebobinados</a></li>
+                        <li><a href="servicios.html#cizalla">Corte en Cizalla</a></li>
+                        <li><a href="servicios.html#pulido">Pulido P3 y P4</a></li>
+                        <li><a href="servicios.html#vinil">Colocación Vinil</a></li>
+                        <li><a href="servicios.html#soldadura">Corte y Soldadura</a></li>
+                    </ul>
+                </li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Section - Servicios -->
+    <main class="servicios-main">
+        <div class="servicios-hero">
+            <h1>Nuestros Servicios</h1>
+            <p>Soluciones especializadas en procesamiento de Aluminio y Acero Inoxidable</p>
+        </div>
+
+        <!-- Servicio 1: Nivelación y Corte - IMAGEN DERECHA -->
+        <section class="servicio-section" id="nivelacion">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Nivelación y Corte</h2>
+                    <p>Contamos con equipos de alta precisión para nivelación y corte de láminas de acero inoxidable y aluminio. Nuestro proceso garantiza tolerancias exactas y acabados impecables para satisfacer las necesidades más exigentes de la industria.</p>
+                    <p>Trabajamos con espesores desde calibre 30 hasta 3/16", con dimensiones personalizadas según sus especificaciones.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Precisión milimétrica</li>
+                        <li><i class="fas fa-check-circle"></i> Diversos espesores</li>
+                        <li><i class="fas fa-check-circle"></i> Medidas personalizadas</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/nivelacion.jpg" alt="Nivelación y Corte">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 2: Corte en Cinta - IMAGEN IZQUIERDA -->
+        <section class="servicio-section servicio-reverse" id="cinta">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Corte en Cinta</h2>
+                    <p>Servicio especializado de corte en cinta para perfiles, tubos y barras de acero inoxidable y aluminio. Utilizamos maquinaria de última generación que permite cortes limpios y precisos en diferentes ángulos.</p>
+                    <p>Ideal para proyectos que requieren piezas con dimensiones exactas y acabados profesionales.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Cortes en ángulo</li>
+                        <li><i class="fas fa-check-circle"></i> Alta productividad</li>
+                        <li><i class="fas fa-check-circle"></i> Acabado limpio</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/cinta.jpg" alt="Corte en Cinta">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 3: Rebobinados - IMAGEN DERECHA -->
+        <section class="servicio-section" id="rebobinados">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Rebobinados y Rollos</h2>
+                    <p>Procesamiento de material en rollo con capacidad de rebobinado según las necesidades específicas de cada cliente. Manejamos diferentes anchos y calibres, manteniendo la integridad del material.</p>
+                    <p>Perfecto para industrias que requieren material continuo para sus procesos de manufactura.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Diversos anchos</li>
+                        <li><i class="fas fa-check-circle"></i> Control de tensión</li>
+                        <li><i class="fas fa-check-circle"></i> Sin daño al material</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/rebobinado.jpg" alt="Rebobinados">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 4: Corte en Cizalla - IMAGEN IZQUIERDA -->
+        <section class="servicio-section servicio-reverse" id="cizalla">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Corte en Cizalla</h2>
+                    <p>Servicio de corte en cizalla manual y automática para láminas de acero inoxidable y aluminio. Proceso eficiente para producción en volumen con dimensiones consistentes y precisas.</p>
+                    <p>Ideal para fabricación de piezas rectangulares y cuadradas con bordes limpios.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Alta velocidad</li>
+                        <li><i class="fas fa-check-circle"></i> Bordes limpios</li>
+                        <li><i class="fas fa-check-circle"></i> Producción en volumen</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/cizalla.jpg" alt="Corte en Cizalla">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 5: Pulido - IMAGEN DERECHA -->
+        <section class="servicio-section" id="pulido">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Pulido P3 y P4</h2>
+                    <p>Servicio especializado de pulido grado P3 y P4 para acero inoxidable, logrando acabados brillantes y espejo. Nuestro proceso elimina imperfecciones y proporciona una superficie uniforme de alta calidad.</p>
+                    <p>Ideal para aplicaciones arquitectónicas, decorativas y de alta presentación.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Acabado espejo</li>
+                        <li><i class="fas fa-check-circle"></i> Superficie uniforme</li>
+                        <li><i class="fas fa-check-circle"></i> Grado P3 y P4</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/pulido.jpg" alt="Pulido">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 6: Colocación Vinil - IMAGEN IZQUIERDA -->
+        <section class="servicio-section servicio-reverse" id="vinil">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Colocación de Vinil Protector</h2>
+                    <p>Aplicación profesional de película protectora en láminas de acero inoxidable y aluminio. El vinil protege el acabado durante el transporte, almacenamiento y proceso de fabricación.</p>
+                    <p>Garantizamos una aplicación sin burbujas y fácil remoción sin dejar residuos.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Protección total</li>
+                        <li><i class="fas fa-check-circle"></i> Sin residuos</li>
+                        <li><i class="fas fa-check-circle"></i> Fácil remoción</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/vinil.jpg" alt="Colocación Vinil">
+                </div>
+            </div>
+        </section>
+
+        <!-- Servicio 7: Corte y Soldadura - IMAGEN DERECHA -->
+        <section class="servicio-section" id="soldadura">
+            <div class="servicio-container">
+                <div class="servicio-content">
+                    <h2>Corte y Soldadura</h2>
+                    <p>Servicios especializados de corte y soldadura TIG y MIG para acero inoxidable y aluminio. Contamos con soldadores certificados que garantizan uniones de alta calidad y resistencia.</p>
+                    <p>Trabajamos en proyectos customizados, desde pequeñas piezas hasta estructuras complejas.</p>
+                    <ul class="servicio-features">
+                        <li><i class="fas fa-check-circle"></i> Soldadura TIG/MIG</li>
+                        <li><i class="fas fa-check-circle"></i> Personal certificado</li>
+                        <li><i class="fas fa-check-circle"></i> Proyectos a medida</li>
+                    </ul>
+                </div>
+                <div class="servicio-imagen">
+                    <img src="imagenes/soldadura.jpg" alt="Corte y Soldadura">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="imagenes/INOXIDABLES.png" alt="Logotipo" class="footer-logo-img">
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="footer-center">
+                <div class="footer-menu">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="servicios.html#nivelacion">Nivelación y Corte</a></li>
+                        <li><a href="servicios.html#cinta">Corte en Cinta</a></li>
+                        <li><a href="servicios.html#rebobinados">Rebobinados</a></li>
+                        <li><a href="servicios.html#cizalla">Corte en Cizalla</a></li>
+                        <li><a href="servicios.html#pulido">Pulido P3 y P4</a></li>
+                        <li><a href="servicios.html#vinil">Colocación Vinil</a></li>
+                        <li><a href="servicios.html#soldadura">Corte y Soldadura</a></li>
+                    </ul>
+                </div>
+                <div class="footer-address">
+                    <h3>Dirección</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Halcón Oriente #20 Col. Lago de Guadalupe Cuautitlán Izcalli Edo. Méx. 54760</p>
+                </div>
+            </div>
+
+            <div class="separator"></div>
+
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-phone"></i> 01(55)6798 0568-69</p>
+                <p><i class="fas fa-envelope"></i> ventas@inoxdelago.com</p>
+            </div>
+        </div>
+
+        <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-x-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navList = document.querySelector('.nav-list');
+            navList.classList.toggle('active');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const hasSubmenu = document.querySelector('.has-submenu > a');
+            
+            if (window.innerWidth <= 767 && hasSubmenu) {
+                hasSubmenu.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    this.parentElement.classList.toggle('active');
+                });
+            }
+
+            // Scroll suave
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    const href = this.getAttribute('href');
+                    if (href !== '#') {
+                        e.preventDefault();
+                        const target = document.querySelector(href);
+                        if (target) {
+                            target.scrollIntoView({
+                                behavior: 'smooth',
+                                block: 'start'
+                            });
+                            if (window.innerWidth <= 767) {
+                                document.querySelector('.nav-list').classList.remove('active');
+                            }
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
